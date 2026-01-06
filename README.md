@@ -45,13 +45,6 @@ WebApp progresiva para gestionar listas de compras eficientemente.
 Aplicación diseñada para centralizar y documentar procesos críticos y documentación interna de la empresa.
 * **Impacto:** Facilita el acceso a la información y estandariza procedimientos operativos.
 
----
-
-### 📈 Estadísticas de GitHub
-
-<p align="left">
-<img src="https://github-readme-stats.vercel.app/api?username=JoaoCorozo&show_icons=true&theme=radical&hide_border=true" alt="JoaoCorozo Stats" />
-</p>
 
 ---
 
